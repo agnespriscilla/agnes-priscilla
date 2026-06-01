@@ -2,14 +2,14 @@
 
 <p align="center">
   <b>Informatics Engineering Student @ ITS Surabaya</b><br>
-  Data Analyst · Full-Stack Developer · Machine Learning Enthusiast
+  Data Analyst & Machine Learning Enthusiast
 </p>
 
 <p align="center">
   <a href="mailto:agnes.priscilla33@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/[username]">
+  <a href="https://linkedin.com/in/agnespriscilla33">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
   </a>
 </p>
@@ -92,24 +92,6 @@ Designed and built the official hotel website from scratch — responsive, cross
 
 ---
 
-### 🎓 Alumni Information System
-> Database Management Course – ITS (2023)
-
-Full database system with CRUD functionality including ERD, CDM, PDM design and SQL implementation.
-
-**Stack:** `MySQL` `HeidiSQL` `SQL (DDL/DML)`
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=agnespriscilla&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agnespriscilla&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>
-
----
-
 ## 📬 Let's Connect!
 
 <p align="center">
@@ -117,7 +99,7 @@ Full database system with CRUD functionality including ERD, CDM, PDM design and 
     <img src="https://img.shields.io/badge/Gmail-agnes.priscilla33%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" />
   </a>
   <br/><br/>
-  <a href="https://linkedin.com/in/[username]">
+  <a href="https://linkedin.com/in/agnespriscilla33">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white" />
   </a>
 </p>
