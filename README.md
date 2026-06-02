@@ -70,7 +70,7 @@ Final-year Informatics Engineering student at **ITS Surabaya** (GPA **3.56/4.00*
 
 Applying unsupervised machine learning clustering to identify behavioral patterns in cryptocurrency price and trading volume data. Conducted in-depth EDA, preprocessing, and cluster evaluation.
 
-**Stack:** `Python` `Scikit-learn` `Jupyter Notebook` `K-Means` `DBSCAN` `EDA`
+**Stack:** `Python` `Scikit-learn` `Jupyter Notebook` `EDA`
 
 ---
 
